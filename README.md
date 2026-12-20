@@ -1,1 +1,1 @@
-# miniproject
+https://github.com/arulkumaran-git/student-record-management 
